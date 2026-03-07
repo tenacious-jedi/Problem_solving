@@ -8,6 +8,7 @@ A transaction is possibly invalid if:
 Return a list of transactions that are possibly invalid. You may return the answer in any order.
 eg. Input: transactions = ["alice,20,800,mtv","alice,50,1200,mtv"]
     Output: ["alice,50,1200,mtv"]
+Approach: parse the string, and split it on the delimiter, hashmap is ideal to store based on name as per condition  #2 above and check amt and time proximity.
 '''
 import collections
 
@@ -22,13 +23,14 @@ def getInvalidTransaction(arr):
         count[name].append((sec, city, index))
         if int(amt) > 1000:
             inValidset.add(index)
-        for s, c, index in count[name]:
+        for s, c, index2 in count[name]:
             if abs (int(s) - int(sec)) < 60 and c!= city:
-                inValidset.add(index)    
+                inValidset.add(index)
+                inValidset.add(index2)
     for num in inValidset:
         result.append(arr[num])
-    return result
 
+    return result
 
 def main():
     #Testcase1
