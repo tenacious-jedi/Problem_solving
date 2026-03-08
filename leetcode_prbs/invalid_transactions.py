@@ -8,7 +8,7 @@ A transaction is possibly invalid if:
 Return a list of transactions that are possibly invalid. You may return the answer in any order.
 eg. Input: transactions = ["alice,20,800,mtv","alice,50,1200,mtv"]
     Output: ["alice,50,1200,mtv"]
-Approach: parse the string, and split it on the delimiter, hashmap is ideal to store based on name as per condition  #2 above and check amt and time proximity.
+Approach: parse the string, and split it on the delimiter, hashmap is ideal with name as key and per condition  #2 above and check amt and time proximity.
 '''
 import collections
 
