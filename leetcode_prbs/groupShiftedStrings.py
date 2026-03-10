@@ -1,3 +1,5 @@
+#Problem Group Shifted Strings
+# 249 Group Shifted strings
 #Given a list of strings which contains only lowercase alphabets, group all strings that belong to the same shifting sequence.
 #Example:
 #Input: ["abc", "bcd", "acef", "xyz", "az", "ba", "a", "z"],
