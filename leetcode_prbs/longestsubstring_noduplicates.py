@@ -22,8 +22,33 @@ def findLongestSubArray(arr):
         maxLen = max(currentLen, maxLen)
     return maxLen
 
+
+#As mentioned above having the pop(0) method would considerably increase the time complexity for very large strings, since it is inside the loop.
+#To get rid of it, we will just keep a note of the start index of the best longest non-repeated string.
+
+def findLongestSubArray2(arr):
+    currentLen =0
+    maxLen =0
+    left =0
+    seen = set()
+    startLongestIndex=left
+
+    for right in range(len(arr)):
+        while arr[right] in seen:
+            seen.remove(arr[left])
+            currentLen -=1
+            left +=1
+        seen.add(arr[right])
+        currentLen = right -left +1
+        
+        if currentLen > maxLen:
+            maxLen = currentLen
+            startLongestIndex = left        
+    print (f'longest string is :{arr[startLongestIndex : startLongestIndex+maxLen]}')
+    return maxLen
+
 def main():
     #Testcase 
-    
-    print (findLongestSubArray("bbbbb"))
+    print (findLongestSubArray("bbbbb")
+    print (findLongestSubArray2("abababcdebabcb")))
 main()
