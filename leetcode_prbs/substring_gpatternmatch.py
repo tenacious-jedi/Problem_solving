@@ -1,0 +1,21 @@
+# Leetcode 3407. Substring Matching Pattern
+#You are given a string s and a pattern string p, where p contains exactly one '*' character. The '*' in p can be replaced with any sequence of zero or more characters. Return true if p can be made a substring of s, and false otherwise.
+
+def checkIfSubstring(pattern, mainstr):
+    leftpart, rightpart = pattern.split("*")
+    leftindex = mainstr.find(leftpart)
+    rightindex = mainstr.find(rightpart, leftindex+len(leftpart))
+    if leftindex == -1 or rightindex == -1 or rightindex < leftindex:
+        return False
+    return True
+
+def main():
+    #Test Case1
+  
+    pattern = "ee*e"
+    mainstr = "leetcode"
+    print (checkIfSubstring(pattern, mainstr))
+main()
+
+
+
