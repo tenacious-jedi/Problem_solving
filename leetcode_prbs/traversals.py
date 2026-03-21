@@ -1,0 +1,38 @@
+from collections import deque
+#DFS traversal
+def dfs(graph, start):
+    visited = set()
+    stack = [start]
+    order = []
+    while stack:
+        node = stack.pop()           
+        if node not in visited:
+            visited.add(node)
+            order.append(node)
+            for neighbor in graph[node]:
+                if neighbor not in visited:
+                    stack.append(neighbor)   
+    return order
+ 
+#BFS traversal
+def bfs(graph, start):
+    visited = set()
+    queue = deque([start])
+    visited.add(start)
+    result = []
+    while queue:
+        node = queue.popleft()     
+        result.append(node)
+
+        for neighbor in graph[node]:
+            if neighbor not in visited:
+                visited.add(neighbor)
+                queue.append(neighbor)   
+
+    return result
+
+def main():
+    graph = ['A', 'B', 'D', 'E', 'F', 'C']
+    start = "A"
+    print (bfs(graph, start))
+main()
