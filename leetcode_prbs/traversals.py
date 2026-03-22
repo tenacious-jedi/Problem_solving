@@ -3,16 +3,16 @@ from collections import deque
 def dfs(graph, start):
     visited = set()
     stack = [start]
-    order = []
+    result = []
     while stack:
         node = stack.pop()           
         if node not in visited:
             visited.add(node)
-            order.append(node)
+            result.append(node)
             for neighbor in graph[node]:
                 if neighbor not in visited:
                     stack.append(neighbor)   
-    return order
+    return result
  
 #BFS traversal
 def bfs(graph, start):
