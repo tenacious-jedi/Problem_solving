@@ -1,5 +1,5 @@
 ###########################################
-#2. Russian peasant problem
+#2. Russian peasant proble: Given two integers a and b, the task is to multiply them without using the multiplication operator. Instead of that, use the Russian Peasant Algorithm.m
 def russianPeasantProblem(num1,num2):
     russian_dict = collections.defaultdict(int)
     if num1==0 or num2==0:
