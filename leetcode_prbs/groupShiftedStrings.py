@@ -22,7 +22,6 @@ def getGroupedShiftedStrings(arr):
             for i in (range(len(word))):
                 diff = (ord(word[i]) - ord(word[0])) % 26
                 result.append(diff)
-            print (f"result is {result}")
             key = tuple(result)
         count[key].append(word)
     print(count)
