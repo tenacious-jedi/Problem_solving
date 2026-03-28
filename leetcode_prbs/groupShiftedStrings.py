@@ -4,7 +4,10 @@
 #Example:
 #Input: ["abc", "bcd", "acef", "xyz", "az", "ba", "a", "z"],
 #Output:[ ["abc","bcd","xyz"], ["az","ba"], ["acef"], ["a","z"]]
-#Approach :Imp function to remember here is the ord() function in python which takes in character and returns its unicode value. once you get the unicode value for each character of words in the array, calculate and build a hashmap with key with the unique unicode combination of the shift from char from position 0. eg.str acef is a->a is 0 a->c is 2 a->e is 4 and a->f is 5 hence build the hashmap with key as (0,2,4,5).To wrap around the letters, % 26 is used.
+#Approach :Imp function to remember here is the ord() function in python which takes in character and returns its unicode value. 
+#Once you get the unicode value for each character of words in the array, calculate and build a hashmap with key with the unique
+# unicode combination of the shift from char from position 0. eg.str acef is a->a is 0 a->c is 2 a->e is 4 and a->f is 5 hence build
+# the hashmap with key as (0,2,4,5).To wrap around the letters, % 26 is used.
 #time complexity = O(n*k)
 #Space complexity = O(n*k)
 import collections
