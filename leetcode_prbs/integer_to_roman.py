@@ -4,6 +4,7 @@
 #If the value starts with 4 or 9 use the subtractive form representing one symbol subtracted from the following symbol, for example, 4 is 1 (I) less than 5 (V): IV and 9 is 1 (I) less than 10 (X): IX. Only the following subtractive forms are used: 4 (IV), 9 (IX), 40 (XL), 90 (XC), 400 (CD) and 900 (CM).
 #Only powers of 10 (I, X, C, M) can be appended consecutively at most 3 times to represent multiples of 10. You cannot append 5 (V), 50 (L), or 500 (D) multiple times. If you need to append a symbol 4 times use the subtractive form.
 #Given an integer, convert it to a Roman numeral.
+#Approach : Create a hashmap of mapping inegers to roman literals include number 4 and 9, for edge cases. We loop through the list of reverse order of the integers which are keys in the hashmap, chipping at the number toi be converted using the largest possible Roman numeral values first, and appending the roman number thus far to the result string until we loop through the entire values.
 
 
 def getIntToRoman(num):
