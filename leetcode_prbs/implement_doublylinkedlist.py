@@ -21,13 +21,14 @@ class DoublyLinkedList:
         self.tail.next = new_node
         self.tail = new_node
 
-    def __str__(self):
-        nodes = []
+    def print_list(self):
         current = self.head
         while current:
-            nodes.append(str(current.val))
+            if current.next:
+                print(current.val, end="--")
+            else:
+                print(current.val)  # last node, no arrow
             current = current.next
-        return "--".join(nodes)
 
 def main():
     dll = DoublyLinkedList()
@@ -35,6 +36,6 @@ def main():
     for val in values:
         dll.appendAtEnd(val)
     print("Initial Doubly Linked List:")
-    print(dll) 
+    print(dll.print_list()) 
 
 main()
