@@ -19,3 +19,22 @@ def maxDepth(node):
         lDepth = maxDepth(node.left)
         rDepth = maxDepth(node.right)
     return(max(lDepth, rDepth) + 1)
+
+
+#function to check if tree is symmetrical
+def isSymmetrical(node):
+    if node is None:
+        return True
+    else:
+        return IsMirror(node, node)
+
+def IsMirror(root1, root2):
+    # If both trees are empty, then they are mirror images
+    if root1 is None and root2 is None:
+        return True
+
+    if (root1 is not None and root2 is not None):
+        if root1.val == root2.val:
+            return (IsMirror(root1.left, root2.right) and
+                    IsMirror(root1.right, root2.left))
+    return False
