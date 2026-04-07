@@ -31,7 +31,14 @@ def bfs(graph, start):
     return result
 
 def main():
-    graph = ['A', 'B', 'D', 'E', 'F', 'C']
+    graph = {
+    "A": ["B", "C"],
+    "B": ["A", "D"],
+    "C": ["A", "E"],
+    "D": ["B"],
+    "E": ["C"]
+}
+
     start = "A"
     print (bfs(graph, start))
 main()
