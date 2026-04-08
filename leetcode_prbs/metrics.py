@@ -12,14 +12,11 @@ class MetricsBuffer:
         self.buffer = deque()
         self.flush_threshold = flush_threshold
         self.max_buffer_size = max_buffer_size
-        
         self.lock = threading.Lock()
-        
         if allowed_tag_keys is None:
             self.allowed_tag_keys = {"env", "region", "status_code", "method"}
         else:
             self.allowed_tag_keys = set(allowed_tag_keys)
-            
         self._flushing = False
 
     def add_metric(self, metric_name: str, value: float, tags: List[str]):
