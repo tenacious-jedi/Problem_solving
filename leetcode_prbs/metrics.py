@@ -1,3 +1,5 @@
+# Problem to mock aggreagating and adding metrics to a buffer to be stored in a timeseries DB.
+
 import time
 import threading
 from collections import deque
