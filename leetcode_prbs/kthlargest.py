@@ -12,3 +12,13 @@ def findKthLargest(nums, k):
         if len(min_heap) > k:
             heapq.heappop(min_heap)
     return min_heap[0]
+
+#kth smallest
+
+def find_kth_smallest_min_heap(arr, k):
+    heapq.heapify(arr)
+    for _ in range(k - 1):
+        heapq.heappop(arr)
+        
+    return heapq.heappop(arr)
+    return 
