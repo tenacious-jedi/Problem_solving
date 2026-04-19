@@ -5,7 +5,7 @@
 #Example 1:
 #Input: x = 123
 #Output: 321
-
+#Approach : using a 2 pointer approach for left and right pointers pointing to the first and last element of an array of integers the original num, swap left and right.
 
 def  reverseInteger(num):
     sign = -1 if num < 0 else 1
