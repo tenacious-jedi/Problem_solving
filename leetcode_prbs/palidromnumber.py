@@ -14,3 +14,10 @@ def checkPalindromeNumber(num):
             return False
         right -=1
     return True
+
+def main():
+    #Testcases
+    num = -123
+    num1 = 188898881
+    print (checkPalindromeNumber(num))
+main()
