@@ -2,7 +2,7 @@
 #Example 1:
 #Input: nums = [3,2,1,5,6,4], k = 2
 #Output: 5
-#Approach : we can  the heapq datastructure which is a priority queue. once you heapify the array, root is always the min element. inorder to not transform the array in place we use a copy of the array.nsmallest or nlargest can directly be used here. 
+#Approach : we can  the heapq datastructure which is a priority queue. once you heapify the array, root is always the min element. We can use the heapq functions nsmallest or nlargest can directly be used here.but we will use push elements onto the minheap and check if we have gine past k elements to pop. the root will be the kth element. For k smallest flip the logic to put -ve number onto the minheap since we dont have a max heap. the same logic can be used and return the root by multiplying it back by -1. 
 # Time complexity- O(n)
 # space complexity -O(1) 
 
@@ -19,11 +19,15 @@ def findKthLargest(nums, k):
 #kth smallest
 #find k smallest number in an unsorted array. can be solved using different methods of the 
 #heapq, below are  both.
-def findKSmallest2(nums2,k):
-    smallestnum = heapq.nsmallest(k, nums2)[k - 1]
-    print(f'The {k} smallest number in the heap is :{smallestnum}')
-    return smallestnum
-    
+
+#kth Smallest
+def getKthSmallest(arr,k):
+    minheap =[]
+    for num in arr:
+        heapq.heappush(minheap, -num)
+        if len(minheap) > k:
+            heapq.heappop(minheap)
+    return minheap[0] * (-1)    
 
 def find_KthSmallest(arr, k):
     heapq.heapify(arr)
