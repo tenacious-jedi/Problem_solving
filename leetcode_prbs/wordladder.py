@@ -5,7 +5,7 @@
 #Every si for 1 <= i <= k is in wordList. Note that beginWord does not need to be in wordList.
 #Given two words, beginWord and endWord, and a dictionary wordList, return the number of words in the shortest transformation sequence from beginWord to endWord, or 0 if no such sequence exists.
 #Approach - Since the shortest transformation order is required, we lean into a shortest path alg which uses a BFS. start with a pattern map of the entire wordlist array. With the start word as root of the graph perform a BFS where we creat a pattern map of words which are off by one letter.
-#Time Complexity - O(n.m) n words, m letters 
+#Time Complexity - O(n.  26 .m) n words, m letters 
 #SpaceComplexity - O(n.m)
  
 import collections
