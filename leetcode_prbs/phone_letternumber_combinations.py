@@ -3,6 +3,8 @@
 #A mapping of digits to letters (just like on the telephone buttons) is given below. Note that 1 does not map to any letters.
 # time complexity - O(4 ^ N) as the max digits assigned to a number can be 4 as the upper bound, and N is the number of digits in the phone number. 
 # space comlexity - O(N)
+#Approach - The problem asks for all possible combinations, which is a classic signal for a Backtracking (DFS) approach, You start with the first digit and pick a letter. You move to the next digit and pick another letter, continuing until you’ve processed all digits in the input string.
+Once the length of your current combination matches the length of the input digits, you’ve found a valid combination.
 
 class Solution:
     def letterCombinations(self, digits: str) -> list[str]:
