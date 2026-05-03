@@ -13,6 +13,8 @@
 
 # Approach : Since the constraint here is to solve it in constant O(1) time, one array will not work since the time complexity can be O(n) for popping the last element iterating thru the length of the array. So we can use 2 arrays for this purpose, the second  to track the location on the miinum element in the array.
 # An extra stack to store the minimums
+# Time complexity O(1)
+# Space Complexity O(n)
 
 class MinStack:
     def __init__(self):
