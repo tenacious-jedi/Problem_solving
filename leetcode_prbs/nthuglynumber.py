@@ -3,6 +3,8 @@
 #Given an integer n, return the nth ugly number.
 # Example 1: Input: n = 10 , Output: 12
 #Explanation: [1, 2, 3, 4, 5, 6, 8, 9, 10, 12] is the sequence of the first 10 ugly numbers.
+# Time complexity - O(nlogn)
+# Space complexity - O(n)
 
 import heapq
 
