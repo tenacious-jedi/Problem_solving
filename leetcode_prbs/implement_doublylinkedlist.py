@@ -1,3 +1,8 @@
+#Leetcode707. Design Linked List
+# Time Complexity - Insertion at Head/tail or deletion at known node O(1)
+# Space complexity - O(n)
+
+
 import string
 
 class Node:
