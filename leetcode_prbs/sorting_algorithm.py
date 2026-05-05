@@ -1,4 +1,6 @@
 #Sorting Algorithm countingsort
+#Time Complexity: O(n) 
+#Space Complexity: O(k) - k range of numbers
 
 def countingSort(arr):
     if not arr:
