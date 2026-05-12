@@ -2,7 +2,8 @@
 #Example 1:
 #Input: head = [1,2,3,4]
 #Output: [2,1,4,3]
-
+#Time complexity: O(n) 
+#Space compl : O(1)
 
 class ListNode:
     def __init__(self, val=0, next=None):
