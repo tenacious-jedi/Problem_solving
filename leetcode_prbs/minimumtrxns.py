@@ -3,7 +3,7 @@
 #Example:
 #Input: [[0,1,10], [2,0,5]] 
 #Output: Minimum Transactions: 2.
-#
+#Time complexity -O(N!) - N numbr of people without a zero balance. 
 
 import collections
 
