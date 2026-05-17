@@ -1,5 +1,8 @@
 from collections import deque
 #DFS traversal
+#Time complexity: O(V+E) , V, E -vertices and edges
+#Space complexity: O(V)
+
 def dfs(graph, start):
     visited = set()
     stack = [start]
