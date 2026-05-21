@@ -22,7 +22,7 @@ def simplifyPath(inputpath):
                 continue
             case "..":
                 if stack:
-                    stack.pop
+                    stack.pop()
             case _:
                 stack.append(dir)
     return "/" + "/".join(stack)
