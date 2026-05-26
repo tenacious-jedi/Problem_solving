@@ -4,6 +4,8 @@
 #Return an array containing all the safe nodes of the graph. The answer should be sorted in ascending order.
 #Approach - Initial thoughts, scanning the adjacency list, meaning looking for who points to "5" or "6" in the example, which means scanning every adjacency list looking for a 5 or 6 in dict vals. 
 # Instead of scanning the entire adjacency list like above which is goign to be expensive, leading to looping in the adjacency list, if we build the reverse graph upfront, like adjacency_list[5] directly gives you [2, 4], this is the idea, I'm building on. Below is the solution.
+#Time: O(V + E + V log V) (including sort)
+#Space: O(V + E)
 
 import collections
 def getSafeNodes(graph):
