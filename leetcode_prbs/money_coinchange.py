@@ -6,6 +6,7 @@
 #Input: coins = [1,2,5], amount = 11
 #Output: 3
 #Explanation: 11 = 5 + 5 + 1
+## Approach- Best approach is to use dp alg, array where dp[i] = minimum coins needed to make amount i.
 
 def getCoinChange(coins, amount):
     dp = [amount + 1] * (amount + 1)
