@@ -10,6 +10,9 @@
 #  ["0","0","0","0","0"]
 #]
 #Output: 1
+#Approach: using dfs for finding all paths once a 1 is encountered.
+#Time complexity: O(mn) , m-# of rows and #-number of columns
+#Space complexity: O(mn)
 
 def getNumberOfIslands(arr):
     number_of_islands = 0
