@@ -5,6 +5,8 @@
 #Input: nums = [1,1,1,2,2,3], k = 2
 #Output: [1,2]
 
+import heapq
+
 def getTopKFrequentElements(arr, k):
     count =collections.defaultdict(int)
     minheap = []
