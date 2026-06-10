@@ -10,10 +10,31 @@
 #Output: 2
 #Explanation: There are two 2-diff pairs in the array, (1, 3) and (3, 5).
 #Although we have two 1s in the input, we should only return the number of unique pairs
-#
+#Approach- Thinking of minheap seems like a good option, solution below. But on second thoughts, the we adjust the entire heap to maintain the min-heap property on every scan after we pop the smallest.
+#   The other approach is to use  hashmap, shown below, which  seems to be a better option.
 
 
 import heapq
+
+def findPairs2(nums, k):
+    if len(nums) == 0 or k < 0:
+        return 0
+    count = 0
+    seen = {}
+    for i in range(len(nums)):
+        if nums[i] not in seen:
+            seen[nums[i]] = 1
+        else:
+            seen[nums[i]] += 1
+    for i in seen:
+        if k == 0:
+            if seen[i] > 1:
+                count += 1
+        else:
+            if i + k in seen:
+                count += 1
+    return count
+
 
 def findPairs(nums, k):
     if len(nums) == 0 or k < 0:
