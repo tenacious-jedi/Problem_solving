@@ -4,6 +4,8 @@
 #Input: n = 3
 #Output: ["((()))","(()())","(())()","()(())","()()()"]
 #Approach - since we are looking for all possible comibations, looks like best optimal solution would be a dfs (backtacking) solution.
+#Time complexity - O(2^(2n)) = O(4^n)
+#Space - O(n)
 
 def generateParenthses(num):
     result = []
