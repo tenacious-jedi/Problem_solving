@@ -11,6 +11,9 @@
 #Input - ["MyQueue", "push", "push", "peek", "pop", "empty"]
 #[[], [1], [2], [], [], []]
 #Output - [null, null, null, 1, 1, false]
+#Time complexity:O(1)
+#Space complexiy: O(n)
+
 
 class MyQueue:
     def __init__(self):
