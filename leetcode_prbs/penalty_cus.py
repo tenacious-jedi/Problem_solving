@@ -9,7 +9,6 @@
 #Input: customers = "YYNY"
 #Output: 2
 
-
 def bestClosingTime(customers):
     min_penalty = 0
     current_penalty = 0
@@ -17,9 +16,9 @@ def bestClosingTime(customers):
 
     for i, c in enumerate(customers):
         if c == 'Y':
-            current_penalty -= 1 
+            current_penalty -= 1
         else:
-            current_penalty += 1 
+            current_penalty += 1
         if current_penalty < min_penalty:
             min_penalty = current_penalty
             earliest_hour = i + 1
