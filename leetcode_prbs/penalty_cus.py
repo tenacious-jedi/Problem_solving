@@ -9,6 +9,7 @@
 #Input: customers = "YYNY"
 #Output: 2
 
+
 def bestClosingTime(customers):
     min_penalty = 0
     current_penalty = 0
@@ -21,7 +22,7 @@ def bestClosingTime(customers):
             current_penalty += 1 
         if current_penalty < min_penalty:
             min_penalty = current_penalty
-            best_hour = i + 1
+            earliest_hour = i + 1
     return earliest_hour
 
 def main():
