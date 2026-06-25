@@ -7,7 +7,7 @@
 #Input: s = "barfoothefoobarman", words = ["foo","bar"]
 #Output: [0,9]
 #Time complexity - O(n)
-#Space complexity - O(k), k - # of words
+#Space complexity - O(k) k is # of concatenated words to be found in the array
 import collections
 
 def findSubstring(s, words):
