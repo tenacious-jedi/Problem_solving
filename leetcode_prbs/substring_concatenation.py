@@ -6,7 +6,8 @@
 #Example 1:
 #Input: s = "barfoothefoobarman", words = ["foo","bar"]
 #Output: [0,9]
-
+#Time complexity - O(n)
+#Space complexity - O(k), k - # of words
 import collections
 
 def findSubstring(s, words):
