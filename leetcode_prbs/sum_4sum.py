@@ -6,6 +6,8 @@
 #You may return the answer in any order.
 #Example 1: Input: nums = [1,0,-1,0,-2,2], target = 0
 #Output: [[-2,-1,1,2],[-2,0,0,2],[-1,0,0,1]]
+#time ccomplexity: O(n^3)
+#space complexity : O(n)
 
 def fourSum(nums, target):
     nums.sort()
