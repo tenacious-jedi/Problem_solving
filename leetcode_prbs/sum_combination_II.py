@@ -8,6 +8,8 @@
 #[1,7],
 #[2,6]
 #]
+# Time complexity - O(2ⁿ)
+# Space complexity - O(n)
 
 def combinationSum2(candidates, target):
     candidates.sort()
