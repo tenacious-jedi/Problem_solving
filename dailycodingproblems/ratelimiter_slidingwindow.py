@@ -1,3 +1,6 @@
+#Ratelimiting algorithm
+#Time complexity - O(1)
+#Space complexity - O(1)
 import time
 
 class SlidingWindowCounter:
