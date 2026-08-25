@@ -32,6 +32,8 @@ class Solution:
 # /*
 #  Compute the "maxDepth" of a tree -- the number of nodes along the longest path from the root node down to the farthest leaf node.
 # */
+# Time complexity- O(n) n- # of nodes
+# Space complexity- O(n)
     def maxDepth(node):
     	if (node== None) :
      	   return 0
