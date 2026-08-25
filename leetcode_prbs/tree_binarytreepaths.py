@@ -27,3 +27,20 @@ class Solution:
         
         dfs(root, str(root.val))
         return results
+
+
+# /*
+#  Compute the "maxDepth" of a tree -- the number of nodes along the longest path from the root node down to the farthest leaf node.
+# */
+    def maxDepth(node):
+    	if (node== None) :
+     	   return 0
+    	else :
+        	if node.left:
+            		print (node.left.val)
+        	lDepth = maxDepth(node.left)
+        	rDepth = maxDepth(node.right)
+   	 print (lDepth)
+	#print (rDepth)
+    	return(max(lDepth, rDepth) + 1)
+
