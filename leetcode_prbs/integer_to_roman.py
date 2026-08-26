@@ -5,7 +5,8 @@
 #Only powers of 10 (I, X, C, M) can be appended consecutively at most 3 times to represent multiples of 10. You cannot append 5 (V), 50 (L), or 500 (D) multiple times. If you need to append a symbol 4 times use the subtractive form.
 #Given an integer, convert it to a Roman numeral.
 #Approach : Create a hashmap of mapping inegers to roman literals include number 4 and 9, for edge cases. We loop through the list of reverse order of the integers which are keys in the hashmap, chipping at the number toi be converted using the largest possible Roman numeral values first, and appending the roman number thus far to the result string until we loop through the entire values.
-
+#Time complexity: O(1)
+#Space complexity : O(1)
 
 def getIntToRoman(num):
     roman_map = {
