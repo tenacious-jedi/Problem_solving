@@ -1,5 +1,7 @@
 #Leetcode 1305. All Elements in Two Binary Search Trees
 #Given two binary search trees root1 and root2, return a list containing all the integers from both trees sorted in ascending order.
+#Time Complexity - Time: O(n + m) where n,m are nodes in tree1 & tree2
+#Space (stacks): O(h1 + h2) h1 and h2 are height of tree1 & tree2
 
 class TreeNode:
     def __init__(self, val=0, left=None, right=None):
