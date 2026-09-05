@@ -3,6 +3,8 @@
 #Example 1:
 #Input: root = [1,2,3]
 #Output: 1
+#Time complexity - O(n)
+#Space complexity - O(h)
 
 class TreeNode:
     def __init__(self, val=0, left=None, right=None):
