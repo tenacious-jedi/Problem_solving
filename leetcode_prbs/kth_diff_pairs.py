@@ -12,7 +12,8 @@
 #Although we have two 1s in the input, we should only return the number of unique pairs
 #Approach- Thinking of minheap seems like a good option, solution below. But on second thoughts, the we adjust the entire heap to maintain the min-heap property on every scan after we pop the smallest.
 #   The other approach is to use  hashmap, shown below, which  seems to be a better option.
-
+#Time complexity - O(n)
+#Space complexity - O(n)
 
 import heapq
 
