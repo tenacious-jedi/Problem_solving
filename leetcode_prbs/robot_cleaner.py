@@ -10,6 +10,9 @@
 #The starting cell is always open.
 
 #Approach - Problem is simple once you grasp 2 things. First keeping record of relative positioning of robot, since the robot start position cud be anywhere in the grind. Next we need to go backtrack and DFS in a systematic direction (like in a tree where we go to the parent and respective children). So we mainly follow the clock wise direction which we set in our direction array and the point that the robot always turns right and proceeds.Once these rules are establieshed we just go back to our previous position everytime we hit an obstacle and backtrack and DFS again from there. 
+# time complexity - O(n-m) n number of cells, m number of obstables.
+# space complexity - O(n-m) 
+
 
 def robotClean(robot):
     visited = set()
