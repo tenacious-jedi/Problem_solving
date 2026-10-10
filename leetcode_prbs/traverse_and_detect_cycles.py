@@ -18,7 +18,7 @@ def findCycle(graph):
     for node in graph:
         if node not in visited and DFS(node):
                 return True
-        return False
+    return False
 
 def main():
     # A → B → C → A  Cycle
