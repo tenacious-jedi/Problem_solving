@@ -31,6 +31,33 @@ def canFinish(numCourses, prerequisites):
                     stack.append((nxt, False))
     return True
 
+#recursive solution
+def canFinish(numCourses, prerequisites):
+    graph = [[] for _ in range(numCourses)]
+    for a, b in prerequisites:
+        graph[a].append(b)
+    visited = set()   
+    path = set()      
+
+    def dfs(node):
+        visited.add(node)
+        path.add(node)
+        for neighbor in graph[node]:
+            if neighbor in path:      
+                return True
+            if neighbor not in visited and dfs(neighbor):
+                return True
+        path.remove(node)                 
+        return False
+
+    for course in range(numCourses):
+        if course not in visited and dfs(course):
+            return False                  
+    return True                           
+
+
+
+
 def main():         
     print(canFinish(2, [[1, 0], [0, 1]]))  
 main()
