@@ -12,7 +12,7 @@ def dfs(graph, start):
         if node not in visited:
             visited.add(node)
             result.append(node)
-            for neighbor in graph[node]:
+            for neighbor in graph.get(node,[]):
                 if neighbor not in visited:
                     stack.append(neighbor)   
     return result
@@ -27,7 +27,7 @@ def bfs(graph, start):
         node = queue.popleft()     
         result.append(node)
 
-        for neighbor in graph[node]:
+        for neighbor in graph.get(node,[]):
             if neighbor not in visited:
                 visited.add(neighbor)
                 queue.append(neighbor)   
