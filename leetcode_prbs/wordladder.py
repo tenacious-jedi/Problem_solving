@@ -33,7 +33,7 @@ def wordLadder(arr, start, end):
             return path
         for i in range(len(current)):
             newmap= current[:i] +"*"+ current[i+1:]
-            for neighbor in patternHash[newmap]:
+            for neighbor in patternHash.get(newmap,[]):
                 if neighbor not in visited:
                     visited.add(neighbor)
                     queue.append(path + [neighbor])
