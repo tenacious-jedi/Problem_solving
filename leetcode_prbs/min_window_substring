@@ -1,6 +1,8 @@
 #Leetcode 76. Minimum Window Substring
 #Given two strings s and t of lengths m and n respectively, return the minimum window substring of s such that every character in t (including duplicates) is included in the window. If there is no such substring, return the empty string "".
-#
+#Approach- The intuition is that this is a variable length sliding window alg which is true, but the caveat is we have to keep comparing the count of letters in string t and keep a check of how many of those we have striked out to be present in the longer string. We do two things to take care of that, first we build a map array to hold the count of the characters in t and changes as characters go in and out of our window, and second is a variable length to hold how manyof those characters from string t we still need to get a match.
+Time Complexity - O(n) length of the longer string
+Space Complexity - O(1)
 
 def minWindow(arr, t):
     if not arr or not t or len(arr) < len(t):
