@@ -35,3 +35,16 @@ def find_KthSmallest(arr, k):
         heapq.heappop(arr)       
     return heapq.heappop(arr)
     return 
+
+
+#Kth smallest in a matrix
+
+
+def kthSmallest(matrix, k):
+    maxHeap = []
+    for row in matrix:
+        for num in row:
+            heapq.heappush(maxHeap, -num)
+            if len(maxHeap) > k:
+                heapq.heappop(maxHeap)
+    return -maxHeap[0]
