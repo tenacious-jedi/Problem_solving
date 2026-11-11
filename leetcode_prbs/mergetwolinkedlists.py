@@ -27,3 +27,19 @@ class Solution:
         else:
             current.next = list2
         return dummy.next
+
+
+# if the two lists are arrays, we use 2 pointer solution with i and j
+def mergeTwoLists(arr1, arr2):
+    i,j= 0,0
+    result = []
+    while i <len(arr1) and j<len(arr2):
+        if arr1[i] <= arr2[j]:
+            result.append(arr1[i])
+            i +=1
+        else:
+            result.append(arr2[j])
+            j +=1
+    result.extend(arr1[i:])
+    result.extend(arr2[j:])
+    return result
