@@ -8,6 +8,8 @@
 #Movement is restricted to four directions: up, down, left, and right (no diagonal movement).
 #The total travel distance is calculated as the sum of the shortest path distances from your chosen location to each building in the grid. The distance between cells is measured using the Manhattan distance (number of steps needed when moving only horizontally or vertically).
 #Return the minimum total travel distance if it's possible to find such a location that can reach all buildings. If no valid location exists (for example, if some buildings are unreachable from any empty land), return -1.
+#Time comlpexity - O(B × m × n)
+#Space complexity - O(m × n)
 
 from collections import deque
 from collections import deque
