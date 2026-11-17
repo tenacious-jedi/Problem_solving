@@ -4,14 +4,19 @@
 # Input: comparisons = ["a > b", "b > c"]
 #    • Output: true
 #    • Explanation: You can assign a = 3, b = 2, c = 1. All inequalities are satisfied.
-#Example 2
+#Example 2ve 
 #    • Input: comparisons = ["a > b", "b > c", "c > a"]
 #    • Output: false
 #    • Explanation: From the first two comparisons, a > c. This contradicts the third comparison c > a
-
+# Approah - This was an interesting very open ended question I came across. Input could be constructed in any order, no restrictions.
+ It threw my off as one of of parsing and comparsion checks problem. On looking closer I sensed it was a directed graph problem 
+and the intuition I was building was if we take variables as nodes and the operator between them represented as an edge, 
+eg we have for a > b,  '>' as edge  goign from a -> b and other comparion in the same array saying b > a drawn as  from b-> a,
+we have a contracdiction, namely a cycle. It comes down to finding a cycle in a graph using DFS to rule out a false comparison. 
+  
 import collections
 
-def getComparisonResult(input):
+def getComparaisonResult(input):
     graph = collections.defaultdict(list)
     for left, operator, right in input:
         if operator == '>':
