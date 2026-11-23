@@ -13,6 +13,8 @@
 and the intuition I was building was if we take variables as nodes and the operator between them represented as an edge, 
 eg we have for a > b,  '>' as edge  goign from a -> b and other comparion in the same array saying b > a drawn as  from b-> a,
 we have a contracdiction, namely a cycle. It comes down to finding a cycle in a graph using DFS to rule out a false comparison. 
+#Time complexity - O(V + E)
+#Space complexity - O(V + E)
   
 import collections
 
